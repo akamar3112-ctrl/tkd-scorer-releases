@@ -1,6 +1,6 @@
-# TKD Scorer Pro — EULA, Terms & Offline-First Privacy Summary
+﻿# TKD Scorer Pro — EULA, Terms & Offline-First Privacy Summary
 
-- **Publisher:** FrameByte Works
+- **Publisher:** RunCraft Works
 - **Product:** TKD Scorer Pro (Desktop Releases, v2.3.0)
 - **Website:** https://tkdscorerpro.vercel.app
 - **Full Terms & EULA:** https://tkdscorerpro.vercel.app/terms.html
@@ -15,7 +15,7 @@
 
 By downloading, installing, evaluating, or activating **TKD Scorer Pro**, you agree to the full [Terms & EULA](https://tkdscorerpro.vercel.app/terms.html), [Privacy Policy](https://tkdscorerpro.vercel.app/privacy.html), and [Refund & Delivery Policy](https://tkdscorerpro.vercel.app/refunds.html):
 
-- **Single-PC HWID License:** Commercial licenses are RSA-signed by FrameByte Works and bound to a single computer's Hardware ID (`HWID`), verified locally offline. One license is required per scoring PC unless covered by an explicit multi-mat agreement.
+- **Single-PC HWID License:** Commercial licenses are RSA-signed by RunCraft Works and bound to a single computer's Hardware ID (`HWID`), verified locally offline. One license is required per scoring PC unless covered by an explicit multi-mat agreement.
 - **Free Trial Mode:** Includes up to **3 completed matches within a 24-hour evaluation window** with core scoring features unlocked for pre-purchase testing.
 - **Authorized Use Cases:** Taekwondo dojangs and academies, school/club/district/state/national tournaments, referee training, Instant Video Replay (IVR), and HDMI/TV audience scoreboards.
 - **Prohibited Uses:** Reverse-engineering, decompiling, binary patching, sharing single-PC license keys, unauthorized resale/white-labeling, tampering with match/clock/trial files, or powering commercial betting/gambling feeds.
@@ -24,7 +24,7 @@ By downloading, installing, evaluating, or activating **TKD Scorer Pro**, you ag
 
 ## 2. Official Officiating & Liability Disclaimer
 
-TKD Scorer Pro is an operational scorekeeping and display aid. **FrameByte Works does not officiate competitions.** Official match outcomes, points, Gam-jeom penalties, video review decisions, and protests remain the **sole responsibility of the tournament organizing committee and certified referees**. The software is provided **"AS IS"** without warranty; operators remain responsible for backing up local match exports (PDF/CSV/JSON) and `.webm` replay files.
+TKD Scorer Pro is an operational scorekeeping and display aid. **RunCraft Works does not officiate competitions.** Official match outcomes, points, Gam-jeom penalties, video review decisions, and protests remain the **sole responsibility of the tournament organizing committee and certified referees**. The software is provided **"AS IS"** without warranty; operators remain responsible for backing up local match exports (PDF/CSV/JSON) and `.webm` replay files.
 
 ## 3. Offline-First Privacy Policy Summary
 
@@ -35,7 +35,7 @@ TKD Scorer Pro is an operational scorekeeping and display aid. **FrameByte Works
 
 ## 4. Windows SmartScreen / Unsigned Release Notice
 
-Official installers (`TKD SCORER PRO Setup 2.3.0.exe`, portable `TKD SCORER PRO 2.3.0.exe`) are currently **unsigned** binaries published directly by **FrameByte Works**. Because newly published unsigned executables have not yet built Microsoft SmartScreen reputation, Windows may display *"Windows protected your PC"*.
+Official installers (`TKD SCORER PRO Setup 2.3.0.exe`, portable `TKD SCORER PRO 2.3.0.exe`) are currently **unsigned** binaries published directly by **RunCraft Works**. Because newly published unsigned executables have not yet built Microsoft SmartScreen reputation, Windows may display *"Windows protected your PC"*.
 
 1. Confirm you downloaded the file directly from **https://tkdscorerpro.vercel.app** or **https://github.com/akamar3112-ctrl/tkd-scorer-releases**.
 2. On the SmartScreen prompt, click **More info** and review the filename, then select **Run anyway** if you trust the official release source.

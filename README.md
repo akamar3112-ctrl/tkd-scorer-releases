@@ -1,6 +1,6 @@
 ﻿# TKD Scorer Pro Releases
 
-Official release binaries for **TKD Scorer Pro** by **FrameByte Works** (auto-update & downloads).
+Official release binaries for **TKD Scorer Pro** by **RunCraft Works** (auto-update & downloads).
 
 - **Website:** https://tkdscorerpro.vercel.app
 - **Latest Version:** v2.4.1
